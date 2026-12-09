@@ -40,7 +40,7 @@
 .b2{top:65.4%;min-width:38cqw;white-space:normal}.b2 span{font-size:4.2cqw;line-height:1.75;display:block}.reveal-ph .b2{transition-delay:3.2s}
 .hint{position:absolute;left:0;right:0;bottom:4.5%;z-index:7;text-align:center;font-size:19px;color:#ffe7a0;text-shadow:0 0 12px #000,0 0 6px #000;animation:bob 2.2s infinite ease-in-out}
 @keyframes bob{50%{opacity:.55}}
-.again{position:absolute;left:50%;bottom:3.5%;transform:translateX(-50%);z-index:7;cursor:pointer;padding:9px 24px;border-radius:999px;border:1px solid #ffe7a0;background:rgba(10,6,6,.55);color:#ffe7a0;font:700 15px "HK",serif}
+.bar{position:absolute;left:0;right:0;bottom:3.5%;z-index:7;display:flex;justify-content:center;gap:10px}.again,.share{cursor:pointer;padding:9px 18px;border-radius:999px;border:1px solid #ffe7a0;background:rgba(10,6,6,.6);color:#ffe7a0;font:700 15px "HK",serif;text-decoration:none;line-height:1.2}.share{background:rgba(18,110,50,.75);border-color:#bfffd0;color:#fff}.mute{position:absolute;top:10px;left:10px;z-index:8;width:38px;height:38px;border-radius:50%;border:1px solid #ffe7a0;background:rgba(10,6,6,.55);font-size:18px;cursor:pointer;color:#ffe7a0}
 .hidden{display:none}
 .fx{position:absolute;inset:0;z-index:8;pointer-events:none;width:100%;height:100%}
 
