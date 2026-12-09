@@ -8,7 +8,7 @@ export function initInvite(root){
   size();window.addEventListener('resize',size);
   function setPhase(p){phase=p;root.classList.remove('p1','opening-ph','reveal-ph');if(p==='opening')root.classList.add('opening-ph');if(p==='reveal')root.classList.add('reveal-ph');
     hint.textContent=p==='closed'?'اضغط على الشاشة مرتين':'';hint.classList.toggle('hidden',p!=='closed'&&p!=='p1');again.classList.toggle('hidden',p!=='reveal');share.classList.toggle('hidden',p!=='reveal');mute.classList.toggle('hidden',p==='closed')}
-  let au=null;function music(){try{if(!au){au=new Audio('music.mp3');au.loop=true;au.volume=.7}au.play().catch(()=>{})}catch(e){}}
+  let au=null;function music(){try{if(!au){au=new Audio('music.mp3?v=5');au.loop=true;au.volume=.7}au.play().catch(()=>{})}catch(e){}}
   mute.addEventListener('click',()=>{if(!au)music();else{au.muted=!au.muted}mute.textContent=(au&&au.muted)?'🔇':'🔊'});
   const petals=n=>{for(let i=0;i<n;i++){const c=['#c8102e','#e0344c','#a1122b','#ff5d73','#f6d56e'][i%5],x=R(0,W),vy=R(1,2.4),s=R(7,13),r=R(0,6),vr=R(-.05,.05),ph=R(0,6);let t=-R(0,60);
     P.push({draw(g){t++;if(t<0)return true;const y=-20+t*vy;if(y>H+30)return false;g.save();g.translate(x+Math.sin(t/30+ph)*36,y);g.rotate(r+vr*t);g.scale(1,Math.abs(Math.cos(t/25+ph))*.6+.4);g.fillStyle=c;g.beginPath();g.ellipse(0,0,s,s*.6,0,0,7);g.fill();g.restore();return true}})}};
